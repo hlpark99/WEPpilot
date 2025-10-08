@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WEP — Writing Excellence Program | White Paper & Pilot Submission</title>
+  <meta name="description" content="The Writing Excellence Program (WEP) is a fast, fair, data-driven writing assessment. Upload student work (JPG/PNG/PDF) and request an evaluation during the pilot stage." />
+  <meta name="keywords" content="WEP, Writing Excellence Program, writing assessment, WEI, WPM, Words per Minute, Structure, Content, Mechanics, Ohora English, Incheon Songdo" />
+  <link rel="canonical" href="https://example.com/wep" />
+  <meta name="robots" content="index,follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="WEP — Writing Excellence Program" />
+  <meta property="og:description" content="Global standard for fair, data-driven writing assessment. Pilot submissions open." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com/wep" />
+
+  <style>
+    :root { --bg:#ffffff; --fg:#1a1a1a; --muted:#666; --brand:#0c3550; --accent:#d45d00; --soft:#f6f6f6; --link:#0c4fb3; }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    header{position:sticky;top:0;background:#fff;border-bottom:1px solid #eee;z-index:10}
+    .nav{max-width:1100px;margin:0 auto;padding:1.25rem 1rem 1.5rem;display:grid;gap:.6rem;justify-items:center}
+    .wep-logo{width:min(280px,48vw);height:auto}
+    .links{display:flex;gap:1.1rem;flex-wrap:wrap}
+    .links a{color:#555;font-weight:600}
+
+    main{max-width:1100px;margin:0 auto;padding:1rem}
+    .hero{display:grid;justify-items:center;text-align:center;padding:2rem 0 1.25rem;gap:1rem}
+    .tag{display:inline-block;font-size:.8rem;background:#ffefe5;color:var(--accent);padding:.25rem .5rem;border-radius:999px;font-weight:700}
+    h1{font-size:clamp(1.8rem,2.5vw + 1rem,3rem);line-height:1.1;margin:.2rem 0}
+    p.lead{font-size:clamp(1rem,.6vw + .8rem,1.15rem);color:var(--muted);max-width:72ch;margin:0 auto}
+    .cta-row{display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center;margin-top:.5rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:.8rem 1rem;border-radius:.75rem;border:1px solid #ddd;background:#fff;font-weight:700;cursor:pointer}
+    .btn.primary{background:var(--brand);color:#fff;border-color:transparent}
+
+    section{padding:2rem 0}
+    .grid{display:grid;gap:1rem}
+    .grid.cols-2{grid-template-columns:1fr}
+    @media(min-width:880px){.grid.cols-2{grid-template-columns:1.2fr .8fr}}
+    .card{border:1px solid #eee;border-radius:1rem;padding:1rem;background:#fff}
+    .kicker{color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.8rem}
+    h2{margin:.3rem 0 1rem;font-size:1.6rem}
+    .hint{color:var(--muted);font-size:.9rem}
+
+    form{display:grid;gap:.75rem}
+    label{font-weight:600;font-size:.95rem}
+    input,textarea,select{width:100%;padding:.7rem .75rem;border:1px solid #ddd;border-radius:.6rem;font:inherit}
+    input[type="file"]{padding:.5rem}
+
+    footer{border-top:1px solid #eee;padding:1.5rem 1rem 3rem;color:#444}
+    .footer-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+    @media(min-width:700px){.footer-grid{grid-template-columns:2fr 1fr}}
+    .tiny{font-size:.8rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav" aria-label="Primary">
+      <!-- Inline SVG logo that matches your PNG; underline width trimmed to WEP text width -->
+      <svg class="wep-logo" viewBox="0 0 700 220" role="img" aria-label="WEP logo">
+        <title>WEP</title>
+        <g fill="none" fill-rule="evenodd">
+          <text x="40" y="140" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="140" fill="#0c3550">WEP</text>
+          <!-- Registered mark at top-right of P -->
+          <circle cx="605" cy="52" r="18" stroke="#0c3550" stroke-width="5" fill="none"/>
+          <text x="596" y="58" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#0c3550">R</text>
+          <!-- Orange underline: shortened to match the word width -->
+          <rect x="45" y="170" width="382" height="10" rx="3" fill="#d45d00"/>
+        </g>
+      </svg>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#framework">Framework</a>
+        <a href="#submit">Submit Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="tag">Pilot • 베타 운영</span>
+      <h1>The global standard for writing assessment</h1>
+      <p class="lead">The Writing Excellence Program (WEP) measures student writing growth across four dimensions — <strong>Productivity (Fluency)</strong>, <strong>Structure</strong>, <strong>Content</strong>, and <strong>Mechanics</strong>. By combining speed and quality, WEP yields a single <strong>Writing Excellence Index (WEI)</strong> you can trust.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#submit">Upload Work & Request Evaluation</a>
+      </div>
+    </section>
+
+    <section id="about" class="grid cols-2">
+      <article class="card">
+        <div class="kicker">About WEP</div>
+        <h2>Global standard for fair writing assessment</h2>
+        <p>WEP is designed to become the <strong>global standard</strong> for <em>fast, fair, data‑driven</em> writing evaluation. It tracks progress over time so teachers, parents, and students can make informed decisions with clear, comparable data.</p>
+        <ul>
+          <li><strong>Holistic but measurable:</strong> speed + quality in one index (WEI).</li>
+          <li><strong>Mode‑aware:</strong> handwriting vs typing normalization by grade (WPM included).</li>
+          <li><strong>Transparent rubrics:</strong> simple categories; rich analytics.</li>
+        </ul>
+      </article>
+      <aside class="card" role="complementary">
+        <div class="kicker">Pilot 안내</div>
+        <h2>파일 제출 & 데이터 수집 (베타)</h2>
+        <p>지금은 <strong>파일 제출</strong>과 <strong>평가 결과 이메일 발송</strong> 중심의 <em>파일럿 운영</em> 단계입니다. 업로드된 자료는 <strong>WEP 모델 개선</strong>을 위해 익명/가명 처리 후 연구 목적으로만 사용됩니다.</p>
+        <p class="tiny">※ 동의 항목을 통해 수집·보관·학습 목적 사용에 동의해 주세요.</p>
+      </aside>
+    </section>
+
+    <section id="framework">
+      <div class="kicker">Framework</div>
+      <h2>The four dimensions → one WEI</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>1) Productivity (Fluency)</h3>
+          <p>Words per Minute (WPM), time‑bound fluency, normalized by grade and mode (handwriting/typing).</p>
+          <p class="hint">Why it matters: writing stamina & pace relate to output capacity.</p>
+        </div>
+        <div class="card">
+          <h3>2) Structure</h3>
+          <p>Organization, coherence, paragraphing, transitions, and logical flow.</p>
+          <p class="hint">Why it matters: ideas should be navigable.</p>
+        </div>
+        <div class="card">
+          <h3>3) Content</h3>
+          <p>Quality of ideas, relevance, use of evidence/examples, depth of explanation.</p>
+          <p class="hint">Why it matters: strong reasoning beats length alone.</p>
+        </div>
+        <div class="card">
+          <h3>4) Mechanics</h3>
+          <p>Grammar, spelling, vocabulary precision, sentence variety, punctuation.</p>
+          <p class="hint">Why it matters: clarity and correctness enable trust.</p>
+        </div>
+      </div>
+      <p class="hint">Scores combine into a single <strong>Writing Excellence Index (WEI)</strong> to track growth over time across grades.</p>
+    </section>
+
+    <section id="submit">
+      <div class="kicker">Submit</div>
+      <h2>Upload child’s work for evaluation</h2>
+      <p class="hint">Accepted file types: <strong>JPG</strong>, <strong>PNG</strong>, or <strong>PDF</strong> (max 10MB). Phone photos are welcome. One student per submission.</p>
+
+      <form id="submissionForm" enctype="multipart/form-data" novalidate>
+        <div class="grid cols-2">
+          <div>
+            <label for="parentName">Your Name (Parent/Teacher) *</label>
+            <input id="parentName" name="parentName" type="text" autocomplete="name" required />
+          </div>
+          <div>
+            <label for="email">Contact Email *</label>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required />
+          </div>
+          <div>
+            <label for="studentName">Student Name *</label>
+            <input id="studentName" name="studentName" type="text" required />
+          </div>
+          <div>
+            <label for="grade">Grade *</label>
+            <select id="grade" name="grade" required>
+              <option value="" disabled selected>Select</option>
+              <option>K</option><option>1</option><option>2</option><option>3</option>
+              <option>4</option><option>5</option><option>6</option><option>7</option>
+              <option>8</option><option>9</option><option>10</option><option>11</option><option>12</option>
+            </select>
+          </div>
+          <div>
+            <label for="langStatus">Language Status (Mother Tongue / 2nd / 3rd) *</label>
+            <select id="langStatus" name="langStatus" required>
+              <option value="" disabled selected>Select</option>
+              <option>Mother tongue</option>
+              <option>Second language</option>
+              <option>Third language</option>
+            </select>
+          </div>
+          <div>
+            <label for="school">School Name *</label>
+            <input id="school" name="school" type="text" placeholder="e.g., Incheon International School" required />
+          </div>
+          <div>
+            <label for="schoolLocation">School Location (City / Country) *</label>
+            <input id="schoolLocation" name="schoolLocation" type="text" placeholder="e.g., Incheon, South Korea" required />
+          </div>
+        </div>
+        <div>
+          <label for="workFile">Upload child’s work (JPG/PNG/PDF) *</label>
+          <input id="workFile" name="workFile" type="file" accept="image/jpeg,image/png,application/pdf" required />
+          <div class="hint">Phone photo (JPG/PNG) is fine. If you have a document, PDF is also accepted.</div>
+        </div>
+        <div>
+          <label for="notes">Notes (optional)</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Context: timing, handwriting vs typing, accommodations, prompt, etc."></textarea>
+        </div>
+        <div>
+          <label><input type="checkbox" id="consent" required /> I agree that this submission may be used for WEP model improvement during the pilot (data may be anonymized/pseudonymized). 동의합니다.</label>
+        </div>
+        <div class="cta-row">
+          <button class="btn primary" type="submit">Submit for Evaluation</button>
+          <span id="formMsg" role="status" aria-live="polite" class="hint"></span>
+        </div>
+      </form>
+      <p class="tiny">Privacy: We collect files solely to evaluate writing with WEP during the pilot. Files are stored securely and deleted upon request. Email <a href="mailto:ohoraenglish@naver.com">ohoraenglish@naver.com</a> to revoke consent.</p>
+    </section>
+
+    <section id="contact" class="card">
+      <div class="kicker">Contact</div>
+      <h2>O!Hora English Academy — WEP Pilot</h2>
+      <p><strong>Address:</strong> Incheon, Songdo OhoraEnglishAcademy</p>
+      <p><strong>Hours:</strong> Mon–Fri 2:00–7:00</p>
+      <p><strong>Phone:</strong> <a href="tel:+821021501110">010-2150-1110</a></p>
+      <p><strong>Email:</strong> <a href="mailto:ohoraenglish@naver.com">ohoraenglish@naver.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <strong>WEP — Writing Excellence Program</strong>
+        <p class="tiny">© <span id="year"></span> O!Hora English Academy. All rights reserved. “WEI”, “WPM”, and “Writing Excellence Program (WEP)” are service marks under development. Includes the AWE (Handwritten Writing Excellence Program) concept for authentic pen‑and‑paper assessment.</p>
+      </div>
+      <div>
+        <p class="tiny">This site is optimized for speed and privacy. No trackers, no external CSS/JS. Print this page to save the white paper as PDF.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const FORM_ENDPOINT = ""; // set to your Formspree/Make/Zapier/serverless endpoint
+    const $ = (sel) => document.querySelector(sel);
+    const form = document.getElementById("submissionForm");
+    const msg = document.getElementById("formMsg");
+
+    // Year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function say(text, kind = "info") {
+      msg.textContent = text;
+      msg.className = kind === "ok" ? "success" : kind === "warn" ? "notice" : "hint";
+    }
+
+    async function submitViaEndpoint(fd) {
+      if (!FORM_ENDPOINT) throw new Error("No endpoint configured");
+      const res = await fetch(FORM_ENDPOINT, { method: "POST", body: fd });
+      if (!res.ok) throw new Error("Upload failed");
+      return await res.json().catch(() => ({}));
+    }
+
+    function mailtoFallback(values) {
+      const subject = encodeURIComponent(`[WEP Pilot] ${values.studentName} (G${values.grade}) — Writing Evaluation Request`);
+      const body = encodeURIComponent(
+`Name: ${values.parentName}
+Email: ${values.email}
+Student: ${values.studentName}
+Grade: ${values.grade}
+Language Status: ${values.langStatus}
+School: ${values.school}
+Location: ${values.schoolLocation}
+Notes: ${values.notes || "(none)"}
+
+Please attach the JPG/PNG/PDF and send. Thank you!
+
+Consent: granted for pilot model improvement.`
+      );
+      window.location.href = `mailto:ohoraenglish@naver.com?subject=${subject}&body=${body}`;
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      say("Validating…");
+
+      const parentName = $("#parentName").value.trim();
+      const email = $("#email").value.trim();
+      const studentName = $("#studentName").value.trim();
+      const grade = $("#grade").value;
+      const langStatus = $("#langStatus").value;
+      const school = $("#school").value.trim();
+      const schoolLocation = $("#schoolLocation").value.trim();
+      const file = $("#workFile").files[0];
+      const notes = $("#notes").value.trim();
+      const consent = $("#consent").checked;
+
+      if (!parentName || !email || !studentName || !grade || !langStatus || !school || !schoolLocation || !file || !consent) {
+        say("Please complete all required fields (별표 표시 항목).", "warn");
+        return;
+      }
+      const allowed = ["image/jpeg","image/png","application/pdf"];
+      if (file && !allowed.includes(file.type)) {
+        say("Allowed types: JPG, PNG, or PDF.", "warn");
+        return;
+      }
+      if (file && file.size > 10 * 1024 * 1024) {
+        say("File too large (max 10MB).", "warn");
+        return;
+      }
+
+      const fd = new FormData();
+      fd.append("parentName", parentName);
+      fd.append("email", email);
+      fd.append("studentName", studentName);
+      fd.append("grade", grade);
+      fd.append("languageStatus", langStatus);
+      fd.append("school", school);
+      fd.append("schoolLocation", schoolLocation);
+      fd.append("notes", notes);
+      fd.append("consent", "true");
+      fd.append("file", file);
+
+      try {
+        say("Uploading…");
+        await submitViaEndpoint(fd);
+        say("Submitted! We'll contact you by email.", "ok");
+        form.reset();
+      } catch (err) {
+        console.warn(err);
+        say("Couldn’t upload automatically. Opening email draft — please attach the file and send.", "warn");
+        mailtoFallback({ parentName, email, studentName, grade, langStatus, school, schoolLocation, notes });
+      }
+    });
+  </script>
+</body>
+</html>
